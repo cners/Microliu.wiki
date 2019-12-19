@@ -63,16 +63,18 @@
 ```
 
 application.*.json
-```	{
-	  "Logging": {
-		"IncludeScopes": true,
-		"LogLevel": {
-		  "Default": "Information", //Trace,Information,Warning,Error,Debug
-		  "Microsoft": "Warning",
-		  "Microsoft.Hosting.Lifetime": "Information"
-		}
-	  }
-	}
+```
+{
+  "Logging": {
+    "IncludeScopes": true,
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft": "Warning",
+      "Microsoft.Hosting.Lifetime": "Information"
+    }
+  }
+}
+
 ```
 
 ### add code 'Program.cs'
