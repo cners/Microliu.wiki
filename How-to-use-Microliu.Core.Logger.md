@@ -12,7 +12,7 @@
 
 ### Create File 'nlog.config'
 
-`<?xml version="1.0" encoding="utf-8" ?>
+```<?xml version="1.0" encoding="utf-8" ?>
 	<nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd"
 		  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 		  autoReload="true"
@@ -59,10 +59,11 @@
 		<logger name="*" minlevel="Trace" writeTo="logconsole" />
 		<logger name="*" minlevel="Trace" writeTo="exceptionless" />
 	  </rules>
-	</nlog>`
+	</nlog>
+```
 
 application.*.json
-`	{
+```	{
 	  "Logging": {
 		"IncludeScopes": true,
 		"LogLevel": {
@@ -71,11 +72,13 @@ application.*.json
 		  "Microsoft.Hosting.Lifetime": "Information"
 		}
 	  }
-	}`
+	}
+```
 
 ### add code 'Program.cs'
 
-`using Microsoft.AspNetCore.Hosting;
+```
+using Microsoft.AspNetCore.Hosting;
 	using Microsoft.Extensions.Hosting;
 	using Microsoft.Extensions.Logging;
 	using NLog.Web;
@@ -119,7 +122,8 @@ application.*.json
 					})
 					.UseNLog();// NLog: Setup NLog for Dependency injection
 		}
-	}`
+	}
+```
 
 
 ### update nlog.config file
@@ -127,7 +131,9 @@ application.*.json
 how to connect  Exceptionless?
 
 更新nlog.config中的 apiKey和serverUrl即可
-`<target xsi:type="Exceptionless" name="exceptionless" apiKey="apiKey" serverUrl="http://10.0.0.101:11012">`
+```
+<target xsi:type="Exceptionless" name="exceptionless" apiKey="apiKey" serverUrl="http://10.0.0.101:11012">
+```
 
 
 
