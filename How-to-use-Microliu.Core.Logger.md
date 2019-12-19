@@ -2,7 +2,7 @@
 
 ### Create one 'Asp.net core 2.2+' Project
 
-### Install NuGet
+### Auto Install NuGet
 
 	Exceptionless 4.3.2027
 	Exceptionless.AspNetCore 4.3.2027
