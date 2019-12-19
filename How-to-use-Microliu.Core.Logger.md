@@ -1,8 +1,8 @@
 
 
-### 新建Asp.net core 2.2+项目
+### Create one 'Asp.net core 2.2+' Project
 
-### 安装NuGet
+### Install NuGet
 
 	Exceptionless 4.3.2027
 	Exceptionless.AspNetCore 4.3.2027
@@ -10,7 +10,7 @@
 	NLog 4.6.8
 	NLog.Web.AspNetCore 4.9.0
 
-### 新增配置文件nlog.config
+### Create File 'nlog.config'
 
 	<?xml version="1.0" encoding="utf-8" ?>
 	<nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd"
@@ -73,7 +73,7 @@ application.*.json
 	  }
 	}
 
-### 写入代码到Program.cs
+### add code 'Program.cs'
 
 	using Microsoft.AspNetCore.Hosting;
 	using Microsoft.Extensions.Hosting;
@@ -122,10 +122,11 @@ application.*.json
 	}
 
 
-### 修改配置文件
+### update nlog.config file
 
-连接Exceptionless
-修改nlog.config中的 apiKey和serverUrl即可
+how to connect  Exceptionless?
+
+更新nlog.config中的 apiKey和serverUrl即可
 <target xsi:type="Exceptionless" name="exceptionless" apiKey="apiKey" serverUrl="http://10.0.0.101:11012">
 
 
